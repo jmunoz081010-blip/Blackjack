@@ -31,16 +31,16 @@
 
    - **En Windows (PowerShell o CMD):**
      ```bash
-     cd "$env:USERPROFILE\Desktop"
-     git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-     cd TU_REPOSITORIO
+      cd "$env:USERPROFILE\Desktop"
+      git clone https://github.com/jmunoz081010-blip/Blackjack.git
+      cd Blackjack
      ```
 
    - **En Mac o Linux:**
      ```bash
      cd ~/Desktop
-     git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-     cd TU_REPOSITORIO
+     git clone https://github.com/jmunoz081010-blip/Blackjack.git
+     cd Blackjack
      ```
 
 2. **Ejecuta el programa:**
