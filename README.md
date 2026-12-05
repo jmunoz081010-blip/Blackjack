@@ -45,7 +45,7 @@
 
 2. **Ejecuta el programa:**
    ```bash
-   python blackjackv2.py
+   py blackjackv2.py
    ```
 
 ## 📂 Estructura
